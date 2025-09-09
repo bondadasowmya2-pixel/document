@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+</head>
+<body>
+    <div class="siri">
+    <div class="box">
+        <h1>STARTERS</h1>
+        <img src="c:\varshini\starters.jpg" alt="starters" height="150px" width="150px">
+    <ol><li>veg kababs</li>
+        <li>corn toast</li>
+        <li>veg manchurian</li>
+        <li>chicken lollipops</li></ol>
+</div>
+    <div class="box">
+        <h1>BIRYANI'S</h1>
+        <img src="c:\varshini\biryani.jpg" alt="biryani" height="150" width="150">
+        <ol>
+            <li>chicken biryani</li>
+            <li>chicken dum biryani</li>
+            <li>mutton biryani</li>
+            <li>prawns biryani</li>
+        </ol>
+    </div>
+    <div class="box">
+        <h1>SALADS</h1>
+        <img src="c:\varshini\salads.jpg" alt="salads" height="150" width="150">
+        <ol>
+            <li>veg salad</li>
+            <li>all mix salad</li>
+            <li>fruit salad</li>
+            <li>veggies salad</li>
+        </ol>
+    </div>
+    <div class="box">
+        <h1>SOUPS</h1>
+        <img src="c:\varshini\soups.jpg" alt="soups" height="150" width="150">
+        <ol>
+            <li>sweet corn soup</li>
+            <li>mutton soup</li>
+            <li>brocolli soup</li>
+            <li>chicken soup</li>
+        </ol>
+    </div>
+</div>
+
+    <style>
+        .siri{
+            color:rgb(184, 11, 54);
+            background-color:rgb(100, 237, 230);
+            display:flex;
+            flex-direction:row;
+            flex-wrap:wrap;
+            justify-content:space-around;
+        }
+        .box{
+            background-color:rgb(239, 255, 20);
+            max-height:350px;
+            min-height:350px;
+            max-width:200px;
+            min-width:200p;
+            align-content:center;
+            box-shadow:2px 2px 2px red;
+        }
+        body{
+           background-color:dimgray;
+           border:5px dotted black;
+           margin: 4px;
+           padding:50px;
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+</head>
+<body>
+    <div class="container">
+      <div class="box">Name</div>
+      <div class="box">Class</div>
+      <div class="box">Branch</div>
+      <div class="box">4</div>
+      <div class="box">5</div>
+      <div class="box">6</div>
+      <div class="box">7</div>
+      <div class="box">8</div>
+      <div class="box">9</div> 
+    </div>
+    <style>
+        .container{
+            color:rgb(255, 80, 95);
+            background-color:deepskyblue;
+            display:flex;
+            flex-direction:column;
+            flex-wrap:wrap;
+            justify-content:space-between;
+        }
+        .box{
+            background-color:rgb(204, 50, 145);
+            max-height:70px;
+            min-height:80px;
+            max-width:50px;
+            min-width:60px;
+            border-radius: 20%;
+            align-content:center;
+        }
+    </style>
+</body>
+</html>

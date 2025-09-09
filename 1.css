@@ -1,0 +1,17 @@
+h1{
+    color:chocolate;
+    padding:35px 60px 40px 50px;
+    background-color:brown ;
+    border:3px dotted violet;
+    margin:2px;
+}
+body{
+    color:darkcyan;
+    border:4px solid black;
+    background-color: goldenrod;
+    margin:100px;
+}
+h2{
+    color:beige;
+    background-color: crimson;
+}
